@@ -13,12 +13,12 @@ Perfil no Tinkercad: https://www.tinkercad.com/users/4kDyp0e5KET?type=circuits
 
 # 🚀 Funcionalidades
 
-- ✅ Leitura da umidade do solo
-- ✅ Conversão da leitura analógica para porcentagem
-- ✅ Exibição da umidade em um display LCD
-- ✅ Botão para ligar/desligar o sistema
-- ✅ LED indicador de status
-- ✅ Simulação 100% online no Tinkercad
+- Leitura da umidade do solo
+- Conversão da leitura analógica para porcentagem
+- Exibição da umidade em um display LCD
+- Botão para ligar/desligar o sistema
+- LED indicador de status
+- Simulação 100% online no Tinkercad
 
 ---
 
