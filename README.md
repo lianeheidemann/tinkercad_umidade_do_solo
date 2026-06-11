@@ -9,17 +9,6 @@ O sistema realiza a leitura da umidade do solo utilizando um sensor de umidade, 
 
 ---
 
-### Tecnologias Utilizadas
-
-- Arduino UNO
-- Linguagem C/C++
-- Sensor de Umidade do Solo
-- Display LCD 16x2
-- Tinkercad
-- Biblioteca `LiquidCrystal`
-
----
-
 ### Componentes Utilizados
 
 - 1x Arduino UNO
